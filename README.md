@@ -12,6 +12,6 @@
 
 ### 🎀 about me
 
-- 📚 **studying:** learning C++ and practicing initial string operations.
-- 💼 **experience:** customer support / call center & storymaker (content creation and video editing).
+- 📚 **studying:** learning C and practicing initial string operations.
+- 💼 **experience:** customer support / contact center & storymaker (content creation and video editing).
 - 🎯 doing my best always!
